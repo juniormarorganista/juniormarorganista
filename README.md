@@ -49,9 +49,8 @@
 ## 📊 GitHub Stats
 
 
-<!-- Entre os dois marcadores abaixo escreve o gerador em D:\Juniormar_Projetos_Github\gitstats-tool. Não
-     edite ali à mão: a próxima execução sobrescreve. Fora dos marcadores nada é
-     tocado. Procedimento: D:\Juniormar_Projetos_Github\gitstats-tool\ATUALIZAR.md -->
+<!-- Everything between the two markers below is rewritten by the card
+     generator on each run. Edit outside the markers only. -->
 <!-- gitstats:start -->
 <div align="center">
 <picture>
