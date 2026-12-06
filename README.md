@@ -20,6 +20,7 @@
 
 ## 🧠 About Me
 
+- 🧭 Postdoctoral researcher in **Applied and Computational Mathematics** - UEL (since 2026)  
 - 🎓 Ph.D. in **Computer Science and Computational Mathematics** - ICMC/USP  
 - 📈 M.Sc. in **Applied and Computational Mathematics** - UEL  
 - 📐 B.Sc. in **Mathematics** - UEM  
@@ -36,7 +37,7 @@
 - 💼 Day job: credit risk modelling at a cooperative financial institution - scoring and rating models, validation and monitoring  
 - 📏 Working with: KS, Gini, PSI, AUC-ROC and WoE/IV, and the data pipelines that feed them  
 - 🧰 Production stack: Python, SQL, R, Databricks  
-- 🔭 Working on: scientific computing & numerical methods projects  
+- 🔭 Postdoc research: finite-difference methods versus neural solvers for PDEs, checked with the method of manufactured solutions  
 - 🌱 Learning: deep learning applied to physical simulations  
 - 👯 Open to collaborate on: applied mathematics, CFD, and data science  
 - 💬 Ask me about: numerical analysis, V&V, Python for science, Fortran
@@ -119,6 +120,10 @@
 ---
 
 ## 📁 Featured Repositories
+
+### 📄 Open Source
+- [**PhD-Thesis-Organista-J-USP**](https://github.com/juniormarorganista/PhD-Thesis-Organista-J-USP) - Fortran reference programs, a Python library and ML-ready datasets behind the 2026 paper on verifying a viscoelastic flow solver ([open access](https://doi.org/10.1002/fld.70096))
+- [**CES-Controle-Entradas-Saidas**](https://github.com/juniormarorganista/CES-Controle-Entradas-Saidas) - Windows work-hours calculator that warns before the end of the working day; under 50 KB, no installation, auditable build (interface in Portuguese)
 
 ### 🧪 Programming & Language Studies
 <p>
