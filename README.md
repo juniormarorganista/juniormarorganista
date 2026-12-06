@@ -6,6 +6,8 @@
 <p>
   <a href="https://juniormarorganista.github.io/"><img src="https://img.shields.io/badge/Website-0e75b6?style=for-the-badge&logo=githubpages&logoColor=white" /></a>
   <a href="https://www.linkedin.com/in/juniormar-organista-1762802a/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://orcid.org/0000-0002-3627-6901"><img src="https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" /></a>
+  <a href="https://lattes.cnpq.br/1314750070962728"><img src="https://img.shields.io/badge/Lattes-1F4E79?style=for-the-badge" /></a>
 </p>
 
 <p>
