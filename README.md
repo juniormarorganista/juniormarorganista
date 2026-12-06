@@ -50,10 +50,10 @@
      generator on each run. Edit outside the markers only. -->
 <!-- gitstats:start -->
 <div align="center">
-<picture>
+<!-- <picture>
   <source media="(prefers-color-scheme: dark)" srcset="cards/stats-dark.svg">
   <img alt="juniormarorganista activity" src="cards/stats-light.svg">
-</picture>
+</picture> -->
 <!-- <picture>
   <source media="(prefers-color-scheme: dark)" srcset="cards/activity-dark.svg">
   <img alt="Commits per day" src="cards/activity-light.svg">
